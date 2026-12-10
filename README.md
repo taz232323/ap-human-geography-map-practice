@@ -6,6 +6,7 @@ This GitHub Pages repository hosts self-contained geography quizzes that can be 
 
 - [United States and Canada](https://taz232323.github.io/ap-human-geography-map-practice/)
 - [Latin America](https://taz232323.github.io/ap-human-geography-map-practice/latin-america/)
+- [North Africa and Southwest Asia (NASWA)](https://taz232323.github.io/ap-human-geography-map-practice/naswa/)
 
 ## Adding another map
 
